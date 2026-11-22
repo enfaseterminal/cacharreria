@@ -25,31 +25,10 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
-      - name: Set up Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: npm
-          cache-dependency-path: diagrama-flujo/package-lock.json
-
-      - name: Install dependencies
-        working-directory: diagrama-flujo
-        run: npm ci
-
-      - name: Run tests
-        working-directory: diagrama-flujo
-        run: npm test
-
-      - name: Build application
-        working-directory: diagrama-flujo
-        run: npm run build
-
       - name: Assemble Pages site
         run: |
           mkdir -p _site
-          git archive --format=tar HEAD -- . ':(exclude)diagrama-flujo' | tar -xf - -C _site
-          mkdir -p _site/diagrama-flujo
-          cp -a diagrama-flujo/dist/. _site/diagrama-flujo/
+          git archive --format=tar HEAD | tar -xf - -C _site
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5

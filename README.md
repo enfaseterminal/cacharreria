@@ -14,14 +14,10 @@ La página principal enlaza a las aplicaciones publicadas. Sus rutas son relativ
 
 ### Arduino Flowchart
 
-Editor educativo que analiza sketches Arduino, genera diagramas SVG por función y permite recorrerlos con un simulador paso a paso.
+Editor web educativo para analizar sketches Arduino, generar diagramas de flujo y simular su ejecución. Este proyecto se ha trasladado a un repositorio independiente.
 
-- **Aplicación:** [Abrir Arduino Flowchart](./diagrama-flujo/)
-- **Guía del proyecto:** [`diagrama-flujo/README.md`](./diagrama-flujo/README.md)
-- **Recursos principales:** `index.html`, `package.json`, `package-lock.json` y `vite.config.js`.
-- **Código fuente:** `src/main.js`; `src/analyzer/analyzer.js`; `src/editor/code-editor.js`, `src/editor/editor-controls.js`; `src/examples/arduino-examples.js`, `src/examples/complete-arduino-example.js`; `src/export/export-manager.js`, `src/export/symbol-legend.js`; `src/flowchart/flow-generator.js`, `src/flowchart/flow-layout.js`, `src/flowchart/svg-renderer.js`; `src/parser/ast.js`, `src/parser/lexer.js`, `src/parser/parser.js`; `src/simulator/expression-evaluator.js`, `src/simulator/simulation-controller.js`, `src/simulator/simulation-engine.js`, `src/simulator/simulation-state.js`; `src/styles/diagram.css`, `src/styles/editor.css`, `src/styles/layout.css`, `src/styles/main.css`, `src/styles/simulator.css`; `src/ui/diagnostics-panel.js`, `src/ui/diagram-selection.js`, `src/ui/simulator-panel.js`, `src/ui/status-panel.js`, `src/ui/theme.js` y `src/ui/toolbar.js`.
-- **Pruebas:** `tests/code-editor.test.js`, `tests/diagram-selection.test.js`, `tests/export-manager.test.js`, `tests/flowchart.test.js`, `tests/parser.test.js`, `tests/simulator.test.js` y `tests/svg-renderer.test.js`.
-- **Desarrollo local:** desde `diagrama-flujo/`, ejecutar `npm ci`, `npm test` y `npm run build`.
+- **Aplicación:** [Abrir Arduino Flowchart](https://enfaseterminal.github.io/arduino-flujo/)
+- **Repositorio y documentación:** [github.com/enfaseterminal/arduino-flujo](https://github.com/enfaseterminal/arduino-flujo)
 
 ### Alias en castellano
 
@@ -78,7 +74,7 @@ Recurso interactivo que explica y valida números de ejemplo con el algoritmo de
 
 ## Publicación
 
-GitHub Pages publica este repositorio en `http://cacharreria.enfaseterminal.com/`; la URL anterior de `enfaseterminal.github.io` redirige al subdominio. El workflow [Deploy GitHub Pages](https://github.com/enfaseterminal/cacharreria/blob/main/.github/workflows/deploy-pages.yml) conserva las carpetas del sitio y publica la compilación de Vite en `diagrama-flujo/`.
+GitHub Pages publica este repositorio en `http://cacharreria.enfaseterminal.com/`; la URL anterior de `enfaseterminal.github.io` redirige al subdominio. Arduino Flowchart se publica por separado desde [su propio repositorio](https://github.com/enfaseterminal/arduino-flujo).
 
 Para que GitHub use ese artefacto, la fuente de publicación de Pages debe estar configurada como **GitHub Actions** en **Settings → Pages → Build and deployment → Source**. En la comprobación actual, HTTP funciona, pero HTTPS presenta un error de certificado para el subdominio; activa HTTPS en GitHub Pages una vez que el certificado del dominio esté listo.
 
