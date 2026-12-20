@@ -4,7 +4,7 @@ Script Bash de diagnóstico para averiguar **dónde está instalada una aplicaci
 
 **Solo consulta información: no instala, no desinstala y no modifica ningún archivo.**
 
-Forma parte del artículo [Linux: cómo localizar una aplicación y desinstalarla desde la terminal](https://www.enfaseterminal.com/) del blog [EnFaseTerminal](https://www.enfaseterminal.com/).
+Forma parte del artículo [Cómo encontrar y desinstalar cualquier aplicación en Linux (Guía definitiva)](https://www.enfaseterminal.com/2026/12/localizar-desinstalar-aplicaciones-linux.html) del blog [EnFaseTerminal](https://www.enfaseterminal.com/).
 
 ## Qué comprueba
 
@@ -29,7 +29,7 @@ Si una herramienta no está instalada en tu equipo, el script lo indica y sigue 
 
 ## Uso
 
-1. Descarga `buscar-aplicacion.sh`.
+1. Descarga [`buscar-aplicacion.sh`](./buscar-aplicacion.sh).
 2. Dale permisos de ejecución:
 
    ```bash
@@ -68,3 +68,7 @@ La búsqueda no distingue mayúsculas de minúsculas y detecta coincidencias par
 ## Antes de desinstalar
 
 Confirma el origen con el gestor correspondiente, revisa el nombre exacto del paquete o identificador y lee la lista de operaciones que propone el gestor antes de aceptar. No borres manualmente archivos de `/usr`, `/opt` o de directorios del sistema si no sabes qué función cumplen.
+
+## Licencia
+
+Este script se distribuye bajo la licencia GNU GPLv3, como el resto de herramientas del repositorio. Consulta el archivo [`LICENSE`](./LICENSE) de esta carpeta.

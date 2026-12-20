@@ -26,6 +26,14 @@ Hoja rápida de referencia de alias en español.
 - **Aplicación:** [Abrir la hoja de referencia](./alias/alias-referencia-rapida.html)
 - **Recurso:** `alias/alias-referencia-rapida.html`
 
+### Buscar aplicación en Linux
+
+Script Bash de diagnóstico para averiguar dónde está instalada una aplicación en Linux y con qué sistema se instaló (APT/DPKG, RPM, Pacman, APK, Snap, Flatpak y AppImage). Solo consulta información: no instala ni desinstala nada.
+
+- **Documentación y descarga:** [Abrir la página del proyecto](./desinstalar_aplicaciones/)
+- **Recursos:** `desinstalar_aplicaciones/buscar-aplicacion.sh` y `desinstalar_aplicaciones/README.md`.
+- **Artículo del blog:** [Cómo encontrar y desinstalar cualquier aplicación en Linux (Guía definitiva)](https://www.enfaseterminal.com/2026/12/localizar-desinstalar-aplicaciones-linux.html)
+
 ### Generador de publicaciones sociales
 
 Herramienta web para preparar publicaciones para redes sociales.
